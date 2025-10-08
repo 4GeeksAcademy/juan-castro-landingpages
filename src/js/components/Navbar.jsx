@@ -1,3 +1,5 @@
+import React from "react"
+
 <nav class="navbar bg-body-tertiary">
     <div class="container-fluid">
         <a class="navbar-brand">Navbar</a>
@@ -11,7 +13,8 @@
             <li class="nav-item">
                 <a class="nav-link" href="#">Link</a>
             </li>
+        </ul>
     </div>
 </nav>
 
-
+export default Navbar;
