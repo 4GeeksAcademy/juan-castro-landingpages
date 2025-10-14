@@ -1,5 +1,5 @@
 import React from "react";
-import navbar from "./navbar";
+import Navbar from 
 
 
 //include images into your bundle
@@ -16,4 +16,4 @@ const newhome = () => {
     );
 };
 
-export default newhome;
+export default Newhome;
