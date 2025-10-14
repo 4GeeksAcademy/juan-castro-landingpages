@@ -9,10 +9,15 @@ import "bootstrap"
 import '../styles/index.css'
 
 // components
-import Home from './components/Home';
-import newhome from './components/newhome';
+//import Home from './components/Home';
+import Newhome from './components/NewHome';
+
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
-    <Home/>
+    <div className='container-fluid ' >
+    {/* <Home/> */}
+    <Newhome/>
+
+    </div>
   </React.StrictMode>,
 )
